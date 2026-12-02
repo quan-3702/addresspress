@@ -1,5 +1,5 @@
 // ---------- Import a list from Excel, CSV or the clipboard (shared by the Press apps) ----------
-// importList({ title, fields: [{ key, label, required, guess: /regex/ }], onDone(rows) })
+// importList({ title, fields: [{ key, label, required, guess: /regex/, second: /regex/ }], onDone(rows) })
 // rows = [{ key: value, ... }] – only non-empty rows.
 const DataIn = (() => {
   const XLSX_URL = 'https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js';
@@ -94,6 +94,7 @@ const DataIn = (() => {
       R('map').innerHTML = opts.fields.map((f) => {
         let pick = -1;
         if (R('head').checked && f.guess) pick = names.findIndex((n, i) => !used.has(i) && f.guess.test(n));
+        if (pick < 0 && R('head').checked && f.second) { const hits = names.map((n, i) => (f.second.test(n) ? i : -1)).filter((i) => i >= 0); if (hits.length > 1 && !used.has(hits[1])) pick = hits[1]; } // e.g. two columns both called "Name" -> the 2nd is the last name
         if (pick < 0 && f.required) pick = names.findIndex((_, i) => !used.has(i));
         if (pick >= 0) used.add(pick);
         return `<label>${esc(f.label)}${f.required ? ' *' : ''}<select data-k="${f.key}"><option value="-1">${f.required ? '– choose –' : '(not used)'}</option>${names.map((n, i) => `<option value="${i}"${i === pick ? ' selected' : ''}>${esc(n)}</option>`).join('')}</select></label>`;
