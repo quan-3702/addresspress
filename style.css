@@ -140,6 +140,9 @@ textarea { min-height: 70px; resize: vertical; }
 .fb-note a { color: var(--accent); }
 .grp-bar { display: flex; gap: 6px; align-items: center; }
 .grp-bar select { flex: 1; padding: 7px 9px; }
+.grp-bar select.sort-by { flex: 0 1 auto; max-width: 46%; }
+.name-row { display: flex; gap: 10px; flex-wrap: wrap; }
+.name-row .field { flex: 1 1 180px; }
 .small { padding: 5px 10px; font-size: 13px; }
 .tight { margin-top: 0 !important; flex-wrap: wrap; align-items: center; }
 .field.inline { flex-direction: row; align-items: center; gap: 6px; }

@@ -1,4 +1,4 @@
-const CACHE = 'addresspress-v10';
+const CACHE = 'addresspress-v11';
 const ASSETS = ['./', 'index.html', 'help.html', 'privacy.html', 'style.css', 'app.js', 'rate.js', 'datain.js', 'manifest.json', 'icon-192.png', 'icon-512.png', 'icon-512-maskable.png'];
 
 self.addEventListener('install', (e) => {
