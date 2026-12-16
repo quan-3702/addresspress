@@ -61,6 +61,14 @@
       </div>
       <label class="check" id="retChkF"><input id="showRet" type="checkbox"> Print my return address on envelopes</label>
       <label class="field" id="addrPosF">Address on the envelope<select id="addrPos"><option value="std">Standard (to the right, for posting)</option><option value="center">Centred (greeting cards)</option></select></label>
+      <label class="check"><input id="imb" type="checkbox"> USPS barcode (Intelligent Mail) under US addresses <span class="badge pro-only">PRO</span></label>
+      <div id="imbOpts" hidden>
+        <div class="two">
+          <label class="field">Mailer ID (optional)<input id="imbMid" type="text" inputmode="numeric" maxlength="9" placeholder="6 or 9 digits"></label>
+          <label class="field">Service type ID<input id="imbStid" type="text" inputmode="numeric" maxlength="3" placeholder="700"></label>
+        </div>
+        <p class="hint">The barcode uses the ZIP or ZIP+4 at the end of each US address. Add your USPS Mailer ID if you have one. Labels need to be at least 3¼ in wide (for example 2 × 4 in labels).</p>
+      </div>
 
       <h2>2 · My return address</h2>
       <textarea id="ret" placeholder="Your name&#10;Street and number&#10;City, State ZIP" spellcheck="false"></textarea>
