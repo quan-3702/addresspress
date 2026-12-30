@@ -157,3 +157,9 @@ textarea { min-height: 70px; resize: vertical; }
 .grp-new { display: flex; gap: 6px; margin-top: 6px; }
 .grp-new input { flex: 1; padding: 6px 8px; font-weight: 400; }
 .warn { color: var(--danger); }
+
+.ret-row { margin-top: 6px; }
+.ret-row select { flex: 1; min-width: 0; }
+.local-row { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-top: 6px; }
+.local-row input { flex: 1; min-width: 0; }
+.local-row .hint { width: 100%; margin: 0; }

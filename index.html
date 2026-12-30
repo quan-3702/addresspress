@@ -52,9 +52,10 @@
         <label class="field">Labels show<select id="labWhat"><option value="to">Each address once</option><option value="ret">Only my return address</option></select></label>
       </div>
       <div class="two">
-        <label class="field">Lettering<select id="font"><option value="sans">Modern</option><option value="serif">Classic</option><option value="script">Handwriting</option><option value="elegant">Elegant ★</option><option value="pen">Pen ★</option></select></label>
+        <label class="field">Lettering<select id="font"><option value="sans">Modern</option><option value="serif">Classic</option><option value="script">Handwriting</option><option value="elegant">Elegant ★</option><option value="local">Your computer’s fonts ★</option><option value="pen">Pen ★</option></select></label>
         <label class="field">Letter size<select id="size"><option value="0.85">Small</option><option value="1">Normal</option><option value="1.2">Large</option><option value="1.4">Extra large</option></select></label>
       </div>
+      <div id="localRow" class="local-row" hidden><input id="localFont" type="text" list="localFonts" placeholder="Font name, e.g. Calibri" maxlength="60"><datalist id="localFonts"></datalist><button id="localLoad" class="ghost small" type="button">List my fonts</button><p id="localHint" class="hint"></p></div>
       <div class="two">
         <label class="field">Decoration <span class="badge pro-only">PRO</span><select id="design"></select></label>
         <label class="field">Ink colour <span class="badge pro-only">PRO</span><select id="ink"></select></label>
@@ -73,6 +74,8 @@
 
       <h2>2 · My return address</h2>
       <textarea id="ret" placeholder="Your name&#10;Street and number&#10;City, State ZIP" spellcheck="false"></textarea>
+      <div class="row-btns tight ret-row"><select id="retPick" title="Saved return addresses"></select><button id="retSave" class="ghost small" type="button">💾 Save</button><button id="retDel" class="ghost small" type="button" title="Remove from the saved list">✕</button></div>
+      <p class="hint">Your return address is kept automatically. Save several (home, business…) to switch quickly.</p>
 
       <h2>3 · Addresses <span id="count" style="text-transform:none;letter-spacing:0"></span></h2>
       <div class="row-btns" style="margin-top:0">
