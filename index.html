@@ -55,7 +55,7 @@
         <label class="field">Lettering<select id="font"><option value="sans">Modern</option><option value="serif">Classic</option><option value="script">Handwriting</option><option value="elegant">Elegant ★</option><option value="local">Your computer’s fonts ★</option><option value="pen">Pen ★</option></select></label>
         <label class="field">Letter size<select id="size"><option value="0.85">Small</option><option value="1">Normal</option><option value="1.2">Large</option><option value="1.4">Extra large</option></select></label>
       </div>
-      <div id="localRow" class="local-row" hidden><input id="localFont" type="text" list="localFonts" placeholder="Font name, e.g. Calibri" maxlength="60"><datalist id="localFonts"></datalist><button id="localLoad" class="ghost small" type="button">List my fonts</button><p id="localHint" class="hint"></p></div>
+      <div id="localRow" class="local-row" hidden><select id="localPick" hidden></select><input id="localFont" type="text" placeholder="…or type a font name, e.g. Arial Narrow" maxlength="60"><button id="localLoad" class="ghost small" type="button">List all my fonts</button><p id="localHint" class="hint"></p></div>
       <div class="two">
         <label class="field">Decoration <span class="badge pro-only">PRO</span><select id="design"></select></label>
         <label class="field">Ink colour <span class="badge pro-only">PRO</span><select id="ink"></select></label>

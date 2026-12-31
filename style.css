@@ -163,3 +163,4 @@ textarea { min-height: 70px; resize: vertical; }
 .local-row { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-top: 6px; }
 .local-row input { flex: 1; min-width: 0; }
 .local-row .hint { width: 100%; margin: 0; }
+.local-row select { width: 100%; }
